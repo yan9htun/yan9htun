@@ -5,10 +5,7 @@
 Systems Engineer in Yangon, Myanmar, working on enterprise infrastructure:
 RHEL, VMware vSphere, SAN/NAS storage, backup and disaster recovery. I
 automate operations with Ansible and Bash/Python, and run observability with
-Prometheus, Grafana and Alertmanager.
-
-Currently at ATG Systems. Previously at AYA Bank PCL, where I was promoted
-from IT Infrastructure Apprentice to Associate Systems Engineer and worked on
+Prometheus, Grafana and Alertmanager. I worked on
 high-availability infrastructure, monitoring and PCI DSS compliance.
 
 ## Core stack
